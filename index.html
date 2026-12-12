@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>More-Ways | אתר דוגמה ללימוד Bootstrap</title>
+    <meta name="description" content="אתר דוגמה לימודי מתוך קורס ה-Full-Stack של More-Ways, שמדגים שימוש ב-Bootstrap 5: גריד רספונסיבי, ניווט, קרוסלה, טפסים ותמיכה מלאה בעברית (RTL).">
+    <meta name="author" content="More-Ways">
+    <link rel="canonical" href="https://bootstrap.more-ways.co.il/">
+    <meta name="theme-color" content="#16142b">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Google Fonts: Heebo (תומך בעברית) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 - גרסת RTL -->
+    <link rel="stylesheet" href="css/bootstrap.rtl.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+
+    <!-- עיצוב האתר -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-offset="80" tabindex="0">
+
+    <!-- ===================== ניווט ===================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="main-nav">
+        <div class="container">
+            <a class="navbar-brand brand" href="#HOME" aria-label="More-Ways - חזרה לראש הדף">
+                <span class="brand-mark">M</span><span class="brand-text">More<span>-</span>Ways</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-links"
+                    aria-controls="nav-links" aria-expanded="false" aria-label="פתיחת תפריט">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav-links">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#HOME">בית</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ABOUT">אודות</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#FEATURES">יכולות</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#SCREENS">מסכים</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#DEVICES">רספונסיביות</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#CONTACT">צור קשר</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== Hero ===================== -->
+    <header class="hero" id="HOME">
+        <div class="container">
+            <div class="row align-items-center min-vh-100 py-5">
+                <div class="col-lg-7 text-center text-lg-start">
+                    <a class="hero-badge reveal" data-reveal="up" href="https://www.more-ways.co.il/programming" target="_blank" rel="noopener">
+                        <i class="fa-solid fa-graduation-cap me-1"></i> פרויקט מקורס ה-Full-Stack של More-Ways
+                    </a>
+                    <h1 class="hero-title reveal" data-reveal="up">
+                        אתר נקי, מודרני <span class="text-gradient">ורספונסיבי</span><br>
+                        שנבנה צעד אחר צעד
+                    </h1>
+                    <p class="hero-lead reveal" data-reveal="up">
+                        אתר דוגמה שמדגים איך בונים עמוד נחיתה מלא עם Bootstrap:
+                        גריד, ניווט, קרוסלה, טפסים ותמיכה מלאה בעברית מימין לשמאל.
+                    </p>
+                    <div class="hero-btns reveal" data-reveal="up">
+                        <a class="btn btn-mw btn-lg" href="https://www.more-ways.co.il/programming" target="_blank" rel="noopener">
+                            לקורס Full-Stack <i class="fa-solid fa-arrow-left ms-1"></i>
+                        </a>
+                        <a class="btn btn-ghost btn-lg" href="#ABOUT">
+                            סיור באתר <i class="fa-solid fa-angle-down ms-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 offset-lg-1 d-none d-lg-block">
+                    <!-- מוקאפ טלפון שנבנה ב-HTML ו-CSS בלבד -->
+                    <div class="phone phone-float reveal" data-reveal="zoom" aria-hidden="true">
+                        <div class="phone-screen">
+                            <div class="app-bar"><i class="fa-solid fa-bars"></i><b>More-Ways</b><i class="fa-regular fa-bell"></i></div>
+                            <div class="app-hero">
+                                <span>ברוכים הבאים</span>
+                                <strong>בונים אתרים בקוד</strong>
+                            </div>
+                            <div class="app-cards">
+                                <div class="app-card"><i class="fa-solid fa-code"></i><span>אתרים</span></div>
+                                <div class="app-card"><i class="fa-solid fa-store"></i><span>חנויות</span></div>
+                                <div class="app-card"><i class="fa-solid fa-graduation-cap"></i><span>חוגים</span></div>
+                                <div class="app-card"><i class="fa-solid fa-rocket"></i><span>דפי נחיתה</span></div>
+                            </div>
+                            <div class="app-tabbar"><i class="fa-solid fa-house"></i><i class="fa-regular fa-heart"></i><i class="fa-regular fa-comment"></i><i class="fa-regular fa-user"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== אודות ===================== -->
+    <section id="ABOUT" class="section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 offset-lg-1">
+                    <div class="section-title reveal" data-reveal="up">
+                        <h2>אודות הפרויקט</h2>
+                        <p>
+                            הפרויקט נולד ב-2019 כתרגיל בקורס Bootstrap, ועודכן ל-Bootstrap 5 עם עברית ועיצוב חדש.
+                            היום הוא משמש כדוגמה לימודית ב<a href="https://www.more-ways.co.il/programming" target="_blank" rel="noopener">קורס ה-Full-Stack של More-Ways</a>,
+                            ומראה לתלמידים איך הרכיבים של Bootstrap עובדים יחד באתר אמיתי.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal" data-reveal="right">
+                    <!-- מוקאפ דפדפן שמדגים את מערכת הגריד -->
+                    <div class="browser" aria-hidden="true">
+                        <div class="browser-bar"><span></span><span></span><span></span><div class="browser-url">more-ways.co.il</div></div>
+                        <div class="browser-body">
+                            <div class="grid-demo">
+                                <div class="g g-12">col-12</div>
+                                <div class="g g-8">col-md-8</div><div class="g g-4">col-md-4</div>
+                                <div class="g g-4">col-4</div><div class="g g-4">col-4</div><div class="g g-4">col-4</div>
+                                <div class="g g-6">col-6</div><div class="g g-6">col-6</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 reveal" data-reveal="left">
+                    <div class="choose-us-title">
+                        <h2>למה Bootstrap?</h2>
+                        <p>ספריית ה-CSS הפופולרית בעולם: חוסכת זמן, שומרת על אחידות ומתאימה כל אתר לכל מסך.</p>
+                    </div>
+
+                    <div class="choose-us-item">
+                        <div class="choose-us-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <div>
+                            <h3>פיתוח מהיר</h3>
+                            <p>רכיבים מוכנים כמו תפריטים, כפתורים, כרטיסים וטפסים מאפשרים לבנות עמוד שלם בזמן קצר, בלי להמציא את הגלגל.</p>
+                        </div>
+                    </div>
+
+                    <div class="choose-us-item">
+                        <div class="choose-us-icon"><i class="fa-solid fa-table-cells-large"></i></div>
+                        <div>
+                            <h3>גריד של 12 עמודות</h3>
+                            <p>מערכת שורות ועמודות גמישה, עם נקודות שבירה למובייל, לטאבלט ולמחשב, שמסדרת את התוכן לבד בכל גודל מסך.</p>
+                        </div>
+                    </div>
+
+                    <div class="choose-us-item">
+                        <div class="choose-us-icon"><i class="fa-solid fa-language"></i></div>
+                        <div>
+                            <h3>תמיכה מלאה בעברית</h3>
+                            <p>בזכות קובץ ה-RTL של Bootstrap 5, כל הרכיבים מתהפכים אוטומטית מימין לשמאל, בלי טריקים ובלי קוד נוסף.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ציטוטים (קרוסלה) ===================== -->
+    <section class="quotes">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 offset-lg-1 reveal" data-reveal="up">
+                    <div id="quotes-carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#quotes-carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="ציטוט 1"></button>
+                            <button type="button" data-bs-target="#quotes-carousel" data-bs-slide-to="1" aria-label="ציטוט 2"></button>
+                            <button type="button" data-bs-target="#quotes-carousel" data-bs-slide-to="2" aria-label="ציטוט 3"></button>
+                        </div>
+
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="quote">
+                                    <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                                    <p>”את הדברים שעלינו ללמוד לפני שנוכל לעשות אותם, אנחנו לומדים על ידי עשייתם.“</p>
+                                    <h3>אריסטו</h3>
+                                    <span>פילוסוף</span>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="quote">
+                                    <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                                    <p>”הדרך היחידה ללמוד שפת תכנות חדשה היא לכתוב בה תוכניות.“</p>
+                                    <h3>דניס ריצ'י</h3>
+                                    <span>יוצר שפת C</span>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="quote">
+                                    <div class="quote-icon"><i class="fa-solid fa-quote-right"></i></div>
+                                    <p>”פשטות היא תנאי מוקדם לאמינות.“</p>
+                                    <h3>אדסחר דייקסטרה</h3>
+                                    <span>מדען מחשב</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== יכולות ===================== -->
+    <section class="section features" id="FEATURES">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 offset-lg-1">
+                    <div class="section-title reveal" data-reveal="up">
+                        <h2>יכולות האתר</h2>
+                        <p>כל חלק בעמוד הזה מדגים יכולת אחרת של Bootstrap ושל CSS ו-JavaScript מודרניים.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-4 reveal" data-reveal="right">
+                    <div class="feature-item feature-start">
+                        <div class="feature-icon"><i class="fa-solid fa-display"></i></div>
+                        <h3>חד בכל מסך</h3>
+                        <p>אייקונים וקטוריים ומוקאפים שנבנו ב-CSS נשארים חדים גם במסכי רטינה.</p>
+                    </div>
+                    <div class="feature-item feature-start">
+                        <div class="feature-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3>מותאם למובייל</h3>
+                        <p>התפריט מתקפל להמבורגר והעמודות נערמות אחת מעל השנייה במסכים קטנים.</p>
+                    </div>
+                    <div class="feature-item feature-start">
+                        <div class="feature-icon"><i class="fa-solid fa-eye"></i></div>
+                        <h3>מבנה ברור</h3>
+                        <p>שימוש בתגיות סמנטיות כמו <code dir="ltr">header</code>, <code dir="ltr">section</code> ו-<code dir="ltr">footer</code>, וכותרות מסודרות.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 my-5 my-lg-0">
+                    <div class="phone phone-center reveal" data-reveal="zoom" aria-hidden="true">
+                        <div class="phone-screen">
+                            <div class="app-bar"><i class="fa-solid fa-arrow-right"></i><b>הפרויקטים שלי</b><i class="fa-solid fa-plus"></i></div>
+                            <div class="app-list">
+                                <div class="app-row"><span class="dot dot-1"></span><div><b>אתר תדמית</b><small>5 עמודים · הושלם</small></div></div>
+                                <div class="app-row"><span class="dot dot-2"></span><div><b>חנות אונליין</b><small>בעבודה · 70%</small></div></div>
+                                <div class="app-row"><span class="dot dot-3"></span><div><b>דף נחיתה</b><small>מוכן לקמפיין</small></div></div>
+                                <div class="app-row"><span class="dot dot-1"></span><div><b>בלוג</b><small>טיוטה</small></div></div>
+                            </div>
+                            <div class="app-progress"><span style="width:70%"></span></div>
+                            <div class="app-tabbar"><i class="fa-solid fa-house"></i><i class="fa-regular fa-folder-open"></i><i class="fa-regular fa-comment"></i><i class="fa-regular fa-user"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 reveal" data-reveal="left">
+                    <div class="feature-item feature-end">
+                        <div class="feature-icon"><i class="fa-solid fa-language"></i></div>
+                        <h3>עברית מימין לשמאל</h3>
+                        <p>טעינת <code dir="ltr">bootstrap.rtl.min.css</code> והגדרת <code dir="ltr">dir="rtl"</code> על תגית ה-html, וזהו.</p>
+                    </div>
+                    <div class="feature-item feature-end">
+                        <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3>אנימציות בגלילה</h3>
+                        <p>אלמנטים נכנסים לתמונה בעזרת IntersectionObserver, בלי ספריות חיצוניות.</p>
+                    </div>
+                    <div class="feature-item feature-end">
+                        <div class="feature-icon"><i class="fa-solid fa-feather"></i></div>
+                        <h3>קל ומהיר</h3>
+                        <p>בלי jQuery ובלי תוספים כבדים: רק Bootstrap ו-JavaScript נקי.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== קריאה לפעולה ===================== -->
+    <section class="cta">
+        <div class="container">
+            <div class="row align-items-center g-4 reveal" data-reveal="up">
+                <div class="col-lg-8 text-center text-lg-start">
+                    <h2>רוצים לבנות אתר כזה בעצמכם?</h2>
+                    <p>בקורס ה-Full-Stack של More-Ways לומדים HTML, CSS, JavaScript ו-Bootstrap, ובונים פרויקטים אמיתיים כמו האתר הזה. קבוצות קטנות של עד 6 תלמידים, אונליין.</p>
+                </div>
+                <div class="col-lg-4 col-xl-3 offset-xl-1 d-grid gap-2">
+                    <a class="btn btn-accent btn-lg" href="https://www.more-ways.co.il/programming" target="_blank" rel="noopener">לפרטים על הקורס</a>
+                    <a class="btn btn-ghost btn-lg" href="https://www.more-ways.co.il" target="_blank" rel="noopener">בניית אתר לעסק</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== מסכים ===================== -->
+    <section class="section screens" id="SCREENS">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 offset-lg-1">
+                    <div class="section-title reveal" data-reveal="up">
+                        <h2>מסכים</h2>
+                        <p>סליידר אופקי שנבנה עם CSS Scroll Snap: אפשר לגרור, לגלול או ללחוץ על החצים.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="screens-slider reveal" data-reveal="up">
+                <button class="slider-btn slider-prev" type="button" aria-label="המסך הקודם"><i class="fa-solid fa-chevron-right"></i></button>
+
+                <div class="screens-track" tabindex="0" aria-label="גלריית מסכים">
+                    <!-- מסך 1: בית -->
+                    <div class="screens-item">
+                        <div class="phone" aria-hidden="true">
+                            <div class="phone-screen">
+                                <div class="app-bar"><i class="fa-solid fa-bars"></i><b>בית</b><i class="fa-solid fa-magnifying-glass"></i></div>
+                                <div class="app-hero app-hero-alt"><span>חדש!</span><strong>חוג Full-Stack</strong></div>
+                                <div class="app-list">
+                                    <div class="app-row"><span class="dot dot-2"></span><div><b>Python למתחילים</b><small>יום ב׳ · 17:00</small></div></div>
+                                    <div class="app-row"><span class="dot dot-3"></span><div><b>פיתוח משחקים</b><small>יום ד׳ · 18:00</small></div></div>
+                                </div>
+                                <div class="app-tabbar"><i class="fa-solid fa-house"></i><i class="fa-regular fa-heart"></i><i class="fa-regular fa-comment"></i><i class="fa-regular fa-user"></i></div>
+                            </div>
+                        </div>
+                        <h4>דף הבית</h4>
+                    </div>
+
+                    <!-- מסך 2: גלריה -->
+                    <div class="screens-item">
+                        <div class="phone" aria-hidden="true">
+                            <div class="phone-screen">
+                                <div class="app-bar"><i class="fa-solid fa-arrow-right"></i><b>גלריה</b><i class="fa-solid fa-sliders"></i></div>
+                                <div class="app-gallery">
+                                    <span class="tile t1"></span><span class="tile t2"></span><span class="tile t3"></span>
+                                    <span class="tile t4"></span><span class="tile t5"></span><span class="tile t6"></span>
+                                </div>
+                                <div class="app-tabbar"><i class="fa-solid fa-house"></i><i class="fa-regular fa-heart"></i><i class="fa-regular fa-comment"></i><i class="fa-regular fa-user"></i></div>
+                            </div>
+                        </div>
+                        <h4>גלריה</h4>
+                    </div>
+
+                    <!-- מסך 3: טופס -->
+                    <div class="screens-item">
+                        <div class="phone" aria-hidden="true">
+                            <div class="phone-screen">
+                                <div class="app-bar"><i class="fa-solid fa-arrow-right"></i><b>צור קשר</b><i class="fa-regular fa-envelope"></i></div>
+                                <div class="app-form">
+                                    <span class="field">שם מלא</span>
+                                    <span class="field">טלפון</span>
+                                    <span class="field field-lg">איך אפשר לעזור?</span>
+                                    <span class="field-btn">שליחה</span>
+                                </div>
+                                <div class="app-tabbar"><i class="fa-solid fa-house"></i><i class="fa-regular fa-heart"></i><i class="fa-regular fa-comment"></i><i class="fa-regular fa-user"></i></div>
+                            </div>
+                        </div>
+                        <h4>טופס</h4>
+                    </div>
+
+                    <!-- מסך 4: הגדרות -->
+                    <div class="screens-item">
+                        <div class="phone" aria-hidden="true">
+                            <div class="phone-screen">
+                                <div class="app-bar"><i class="fa-solid fa-arrow-right"></i><b>הגדרות</b><i class="fa-solid fa-gear"></i></div>
+                                <div class="app-settings">
+                                    <div><span>עריכת פרופיל</span><i class="fa-solid fa-chevron-left"></i></div>
+                                    <div><span>התראות</span><span class="toggle on"></span></div>
+                                    <div><span>מצב כהה</span><span class="toggle"></span></div>
+                                    <div><span>עזרה</span><i class="fa-solid fa-chevron-left"></i></div>
+                                    <div><span>התנתקות</span><i class="fa-solid fa-chevron-left"></i></div>
+                                </div>
+                                <div class="app-tabbar"><i class="fa-solid fa-house"></i><i class="fa-regular fa-heart"></i><i class="fa-regular fa-comment"></i><i class="fa-regular fa-user"></i></div>
+                            </div>
+                        </div>
+                        <h4>הגדרות</h4>
+                    </div>
+
+                    <!-- מסך 5: פתיחה -->
+                    <div class="screens-item">
+                        <div class="phone" aria-hidden="true">
+                            <div class="phone-screen phone-splash">
+                                <span class="brand-mark brand-mark-lg">M</span>
+                                <b>More-Ways</b>
+                                <small>בניית אתרים לעסקים</small>
+                            </div>
+                        </div>
+                        <h4>מסך פתיחה</h4>
+                    </div>
+                </div>
+
+                <button class="slider-btn slider-next" type="button" aria-label="המסך הבא"><i class="fa-solid fa-chevron-left"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== מונים ===================== -->
+    <section class="counter">
+        <div class="container">
+            <div class="row text-center g-4 reveal" data-reveal="up">
+                <div class="col-6 col-md-3">
+                    <div class="counter-item">
+                        <i class="fa-regular fa-calendar"></i>
+                        <h2><span class="counter-num" data-target="2019">0</span></h2>
+                        <p>שנת הפרויקט המקורי</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="counter-item">
+                        <i class="fa-brands fa-bootstrap"></i>
+                        <h2><span class="counter-num" data-target="5">0</span></h2>
+                        <p>גרסת Bootstrap</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="counter-item">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <h2><span class="counter-num" data-target="100">0</span><span>%</span></h2>
+                        <p>רספונסיבי</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="counter-item">
+                        <i class="fa-solid fa-puzzle-piece"></i>
+                        <h2><span class="counter-num" data-target="0">0</span></h2>
+                        <p>תלויות ב-jQuery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== רספונסיביות ===================== -->
+    <section class="section devices" id="DEVICES">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 offset-lg-1">
+                    <div class="section-title reveal" data-reveal="up">
+                        <h2>נראה מעולה בכל מסך</h2>
+                        <p>אותו קוד, אותו תוכן, ופריסה שמתאימה את עצמה למחשב, לטאבלט ולטלפון.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-10 offset-lg-1 reveal" data-reveal="up">
+                    <div class="devices-stage" aria-hidden="true">
+                        <!-- לפטופ -->
+                        <div class="laptop">
+                            <div class="laptop-screen">
+                                <div class="mini-nav"><span class="brand-mark">M</span><i></i><i></i><i></i><i></i></div>
+                                <div class="mini-hero"><b></b><i></i><i class="short"></i><span></span></div>
+                                <div class="mini-cols"><span></span><span></span><span></span></div>
+                            </div>
+                            <div class="laptop-base"></div>
+                        </div>
+                        <!-- טלפון -->
+                        <div class="phone phone-sm">
+                            <div class="phone-screen">
+                                <div class="mini-nav"><span class="brand-mark">M</span><i class="burger"></i></div>
+                                <div class="mini-hero"><b></b><i></i><span></span></div>
+                                <div class="mini-cols mini-cols-stack"><span></span><span></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== עובד בכל מקום ===================== -->
+    <section class="available-on">
+        <div class="container">
+            <div class="row align-items-center reveal" data-reveal="left">
+                <div class="col-lg-6">
+                    <div class="available-title">
+                        <h2>עובד בכל מקום</h2>
+                        <p>נבדק בדפדפנים המודרניים ובכל גדלי המסכים. העבירו את העכבר מעל הריבועים.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row g-0">
+                        <div class="col-4">
+                            <div class="available-on-item" tabindex="0">
+                                <i class="fa-solid fa-desktop"></i>
+                                <div class="available-on-inner"><h3>מחשב</h3></div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="available-on-item" tabindex="0">
+                                <i class="fa-solid fa-tablet-screen-button"></i>
+                                <div class="available-on-inner"><h3>טאבלט</h3></div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="available-on-item" tabindex="0">
+                                <i class="fa-solid fa-mobile-screen-button"></i>
+                                <div class="available-on-inner"><h3>טלפון</h3></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== צור קשר ===================== -->
+    <section class="section contact-us" id="CONTACT">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 offset-lg-1">
+                    <div class="section-title reveal" data-reveal="up">
+                        <h2>צור קשר</h2>
+                        <p>יש שאלה על הפרויקט, על קורס ה-Full-Stack או על בניית אתר? מלאו את הטופס וההודעה תיפתח בוואטסאפ.</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form reveal" data-reveal="up" id="contact-form" novalidate>
+                <div class="row g-3">
+                    <div class="col-lg-4">
+                        <label class="visually-hidden" for="name">שם</label>
+                        <input type="text" class="form-control mb-3" id="name" placeholder="שם" required>
+                        <label class="visually-hidden" for="phone">טלפון</label>
+                        <input type="tel" class="form-control mb-3" id="phone" placeholder="טלפון">
+                        <label class="visually-hidden" for="subject">נושא</label>
+                        <input type="text" class="form-control" id="subject" placeholder="נושא">
+                    </div>
+                    <div class="col-lg-8">
+                        <label class="visually-hidden" for="message">הודעה</label>
+                        <textarea class="form-control mb-3" id="message" rows="5" placeholder="תוכן ההודעה..." required></textarea>
+                        <button type="submit" class="btn btn-mw w-100 submit-btn">
+                            שליחה בוואטסאפ <i class="fa-brands fa-whatsapp ms-1"></i>
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <div class="social-icons reveal" data-reveal="up">
+                <a href="https://www.facebook.com/profile.php?id=100094083860874" target="_blank" rel="noopener" aria-label="פייסבוק"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/moreways.code/" target="_blank" rel="noopener" aria-label="אינסטגרם"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@EYLONMAAYAN" target="_blank" rel="noopener" aria-label="יוטיוב"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://wa.me/972586659111" target="_blank" rel="noopener" aria-label="וואטסאפ"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== פוטר ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-9">
+                    <p class="copyright mb-0">
+                        <span dir="ltr">&copy; 2019–<span id="year">2026</span></span>
+                        <a href="https://bootstrap.more-ways.co.il/">More-Ways</a>
+                        · כל הזכויות שמורות
+                        · <a href="https://www.more-ways.co.il/programming" target="_blank" rel="noopener">פרויקט מקורס ה-Full-Stack</a>
+                    </p>
+                </div>
+                <div class="col-3 text-end">
+                    <a href="#HOME" class="scroll-top" aria-label="חזרה למעלה"><i class="fa-solid fa-angle-up"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (כולל Popper) -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <!-- קוד האתר -->
+    <script src="js/custom.js"></script>
+</body>
+</html>
